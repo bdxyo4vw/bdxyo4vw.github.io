@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>食人之森游戏下载中文版_生存恐怖汉化版_免费下载安装</title>
+<meta name="description" content="食人之森游戏下载中文版专题站，提供食人之森中文版下载、配置要求、汉化说明、剧情解析与玩家问答，全部资源免费获取。">
+<meta name="keywords" content="食人之森游戏下载中文版,食人之森中文版下载,生存恐怖游戏,汉化版游戏下载">
+<meta property="og:title" content="食人之森游戏下载中文版_生存恐怖汉化版_免费下载安装">
+<meta property="og:description" content="食人之森游戏下载中文版：生存恐怖题材，汉化完整，附配置说明与玩法解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c4f;
+  --brand-2:#12a08a;
+  --brand-3:#7fd8c4;
+  --ink:#12211f;
+  --ink-2:#2b3d3a;
+  --muted:#5d716d;
+  --line:#d7e4e0;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --accent:#c8891f;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,92,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+::selection{background:var(--brand-3);color:var(--ink)}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);
+  font-size:.92rem;font-weight:600;
+}
+.main-nav a:hover{background:#e3f1ed;text-decoration:none}
+.main-nav a:active{background:var(--brand-3)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-weight:700;cursor:pointer;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .5rem .3rem .9rem;min-width:180px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:100%;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+@media (max-width:900px){
+  .nav-toggle{display:block;order:2}
+  .search-box{order:3;width:100%;margin-bottom:.4rem}
+  .nav-bar{flex-wrap:wrap}
+  .main-nav{order:4;flex-basis:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eafaf6;
+  background:linear-gradient(140deg,#0b3b32 0%,#0f5c4f 45%,#12736b 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:120%;
+  background:radial-gradient(circle at 30% 30%,rgba(127,216,196,.28),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.25;margin:0 0 .8rem;letter-spacing:.5px}
+.hero h1 span{color:var(--brand-3)}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#c9ece4;margin:0 0 1.4rem;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.75rem 1.35rem;border-radius:999px;font-weight:800;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand-3);color:#06312a;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.btn-primary:hover{background:#a9ecdc;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eafaf6;border:1px solid rgba(234,250,246,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.hero-stats div{font-size:.86rem;color:#b9e0d7}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-art{border-radius:18px;overflow:hidden;border:1px solid rgba(234,250,246,.28);box-shadow:0 22px 44px rgba(0,0,0,.3)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:1.4rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .5rem;line-height:1.3}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.sub{color:var(--muted);max-width:56rem;margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,92,79,.16);border-color:var(--brand-3)}
+.grid{display:grid;gap:1rem}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1000px){.g-4{grid-template-columns:repeat(2,1fr)}.g-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g-2,.g-3,.g-4{grid-template-columns:1fr}}
+
+/* feature pills */
+.pill{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.16rem .6rem;
+  border-radius:999px;background:#e4f3ef;color:var(--brand);margin:0 .3rem .3rem 0;
+}
+.pill.warn{background:#fbeed4;color:#8a5c0c}
+
+/* highlight strip */
+.strip{
+  background:linear-gradient(120deg,#e9f6f2,#f7fbfa);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+
+/* filter / tags */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:.18s ease;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-status{font-size:.85rem;color:var(--muted);margin-left:auto}
+.card.hidden{display:none}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--brand)}
+.meta{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.8rem;color:var(--muted);margin-top:.6rem}
+
+/* interaction bar */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;display:inline-flex;
+  align-items:center;gap:.35rem;transition:.18s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fde8e4;border-color:#f0a898;color:#b5392a}
+.act.saved{background:#e3f4ee;border-color:var(--brand-3);color:var(--brand)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.steps{grid-template-columns:1fr}}
+.step{position:relative;padding-left:3rem}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:0;top:.1rem;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+
+/* spec table */
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;font-size:.92rem}
+th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#e8f4f0;color:var(--brand);font-weight:800;width:36%}
+tr:last-child th,tr:last-child td{border-bottom:0}
+@media (max-width:560px){th{width:42%}td,th{padding:.55rem .65rem;font-size:.86rem}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-weight:800;font-size:.98rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#f1f9f7}
+.faq-q .sign{color:var(--brand-2);font-weight:900;font-size:1.1rem;flex:0 0 auto}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1rem}
+.faq-item.open .sign{transform:rotate(45deg)}
+
+/* comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;margin-bottom:.7rem}
+.comment .who{font-weight:800;font-size:.9rem;color:var(--brand)}
+.comment .when{font-size:.76rem;color:var(--muted)}
+.comment p{margin:.35rem 0 0;font-size:.92rem}
+.comment.hidden-comment{display:none}
+.more-btn{display:inline-block;margin-top:.3rem}
+
+/* footer */
+footer{background:#0c3830;color:#bfe3da;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.35rem}
+footer a{color:#bfe3da}
+footer a:hover{color:#fff}
+.copy{margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(191,227,218,.22);font-size:.82rem;color:#8fbdb2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#0c3830;color:#eafaf6;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;z-index:200;transition:transform .3s ease;box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,32,28,.55);display:none;
+  place-items:center;padding:1rem;z-index:180;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;width:min(520px,94vw);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{color:var(--brand);font-size:1.15rem}
+.modal-close{float:right;border:0;background:#eef6f4;border-radius:50%;width:32px;height:32px;cursor:pointer;font-weight:800;color:var(--brand)}
+.modal-panel input,.modal-panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.92rem;margin-bottom:.7rem;
+}
+.modal-panel textarea{min-height:100px;resize:vertical}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:150;box-shadow:0 10px 24px rgba(15,92,79,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+.prose p{margin:0 0 .9rem}
+.prose ul{padding-left:1.2rem;margin:0 0 .9rem}
+.prose li{margin-bottom:.4rem}
+.quote{
+  border-left:4px solid var(--brand-2);background:#fff;padding:.9rem 1.1rem;border-radius:0 var(--radius) var(--radius) 0;
+  color:var(--ink-2);font-size:.95rem;margin:0 0 1rem;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"食人之森游戏下载中文版",
+  "url":"https://example.com/shirenzhi-sen-download",
+  "description":"食人之森游戏下载中文版专题页，提供汉化说明、配置要求、剧情解析与玩家问答。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"VideoGame",
+  "name":"食人之森（中文版）",
+  "alternateName":"食人之森游戏下载中文版",
+  "genre":["生存恐怖","冒险"],
+  "operatingSystem":"Windows",
+  "gamePlatform":"PC",
+  "inLanguage":"zh-CN",
+  "applicationCategory":"Game",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="mark">食</span>食人之森游戏下载中文版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <form class="search-box" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索玩法、配置、汉化…" aria-label="站内搜索">
+      <button type="submit">搜索</button>
+    </form>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">游戏简介</a></li>
+        <li><a href="#download">下载方式</a></li>
+        <li><a href="#guide">汉化指南</a></li>
+        <li><a href="#spec">配置要求</a></li>
+        <li><a href="#news">资讯点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Survival Horror · 中文汉化</span>
+        <h1>食人之森游戏下载<span>中文版</span>，进入迷雾森林的生存试炼</h1>
+        <p class="lead">食人之森游戏下载中文版专为中文玩家整理：从版本说明、汉化文本、安装步骤到配置要求与玩法解析，一次看清。你可以在这里获取食人之森中文版下载的核心信息，了解如何顺利运行并体验完整剧情。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看下载方式</a>
+          <a class="btn btn-ghost" href="#guide">汉化安装指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3 类</strong>资源整理</div>
+          <div><strong>2026.12</strong>内容更新</div>
+          <div><strong>100%</strong>中文文本覆盖</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="食人之森中文版中的幽暗森林场景，树木与迷雾构成生存恐怖氛围">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">游戏简介</span>
+        <h2>食人之森是什么：生存、恐惧与抉择的森林</h2>
+        <p class="sub">作为一款以森林为舞台的生存恐怖作品，《食人之森》把资源稀缺、夜间追踪和心理压迫结合在一起。中文版让剧情文本、物品说明与字幕全部可读，理解成本大幅降低。</p>
+      </div>
+      <div class="grid g-2">
+        <div class="card prose">
+          <h3>世界观与叙事基调</h3>
+          <p>故事发生在被外界遗弃的山林深处，玩家扮演一名误入林区的调查者，需要在能见度极低的夜晚寻找补给、修复设备并辨别同伴。森林并非单纯的背景，它会随时间改变路径、气味与声音，让每一次探索都带着不确定感。</p>
+          <p>中文版完整翻译了日记碎片、路牌与环境提示，玩家不必再靠猜测推进剧情。对于第一次接触该系列的玩家，食人之森中文版下载后的体验更接近原版设计者的表达意图。</p>
+          <span class="pill">剧情向</span><span class="pill">夜视机制</span><span class="pill">潜行</span>
+        </div>
+        <div class="card prose">
+          <h3>玩法核心与节奏</h3>
+          <p>游戏采用“白天采集、夜间躲避”的双段节奏。白天需要规划路线并收集木材、药草与电池；夜间则依赖听力判断方位，用蹲行和诱饵甩开追踪者。资源管理是全程的核心压力来源，过量奔跑会迅速消耗体力。</p>
+          <p>中文本地化后，物品名称与效果说明更加直观，新手也能快速建立“什么该带走、什么该放弃”的判断。这一点是很多玩家选择食人之森游戏下载中文版的主要原因。</p>
+          <span class="pill">资源管理</span><span class="pill">沙盒探索</span><span class="pill">多结局</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" style="background:#eaf5f2">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">下载方式</span>
+        <h2>食人之森游戏下载中文版的三种获取路径</h2>
+        <p class="sub">不同渠道对应的版本、补丁和运行提示各不相同。下面按玩家常见需求整理，点击标签可筛选，搜索结果会实时过滤。</p>
+      </div>
+
+      <div class="toolbar" id="tagBar">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="pc">PC 版</button>
+        <button class="tag-btn" data-tag="patch">汉化补丁</button>
+        <button class="tag-btn" data-tag="guide">安装指南</button>
+        <button class="tag-btn" data-tag="tool">辅助工具</button>
+        <span class="filter-status" id="filterStatus">共 6 条结果</span>
+      </div>
+
+      <div class="grid g-3" id="dlList">
+        <article class="card" data-tag="pc">
+          <h3><a href="#spec">标准中文版客户端</a></h3>
+          <p>面向首次安装的玩家，包含完整游戏数据与中文语言包，解压后按提示完成校验即可。适合配置中等以上的电脑。</p>
+          <div class="meta"><span>标签：PC 版</span><span>体积：约 12GB</span></div>
+          <div class="actions">
+            <button class="act like" data-base="128">赞 <span class="num">128</span></button>
+            <button class="act save">收藏</button>
+            <button class="act share">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="patch">
+          <h3><a href="#guide">独立汉化补丁</a></h3>
+          <p>适用于已安装原版但文本仍是英文的玩家。补丁覆盖界面、字幕、物品说明与成就描述，安装前请备份原文本文件。</p>
+          <div class="meta"><span>标签：汉化补丁</span><span>体积：约 180MB</span></div>
+          <div class="actions">
+            <button class="act like" data-base="96">赞 <span class="num">96</span></button>
+            <button class="act save">收藏</button>
+            <button class="act share">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="pc patch">
+          <h3><a href="#spec">整合中文直装版</a></h3>
+          <p>把客户端与中文补丁合成一个安装包，减少多步骤操作。安装时注意勾选语言选项，避免落下字体文件。</p>
+          <div class="meta"><span>标签：PC 版 / 汉化</span><span>体积：约 13GB</span></div>
+          <div class="actions">
+            <button class="act like" data-base="214">赞 <span class="num">214</span></button>
+            <button class="act save">收藏</button>
+            <button class="act share">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="guide">
+          <h3><a href="#guide">分步安装图文说明</a></h3>
+          <p>从解压、校验、路径设置到中文语言切换，逐个界面说明常见误区，尤其是中文路径导致的加载失败问题。</p>
+          <div class="meta"><span>标签：安装指南</span><span>阅读约 6 分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="73">赞 <span class="num">73</span></button>
+            <button class="act save">收藏</button>
+            <button class="act share">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="tool">
+          <h3><a href="#spec">运行环境检测工具</a></h3>
+          <p>快速读取显卡、内存与运行库状态，判断当前设备能否流畅运行食人之森中文版，并给出针对性的画质建议。</p>
+          <div class="meta"><span>标签：辅助工具</span><span>体积：约 24MB</span></div>
+          <div class="actions">
+            <button class="act like" data-base="58">赞 <span class="num">58</span></button>
+            <button class="act save">收藏</button>
+            <button class="act share">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="guide tool">
+          <h3><a href="#faq">存档与故障排查清单</a></h3>
+          <p>汇总黑屏、字体缺失、存档读取失败等问题对应的处理顺序，先看清单再动手，通常能省下大量时间。</p>
+          <div class="meta"><span>标签：指南 / 排查</span><span>阅读约 5 分钟</span></div>
+          <div class="actions">
+            <button class="act like" data-base="41">赞 <span class="num">41</span></button>
+            <button class="act save">收藏</button>
+            <button class="act share">分享</button>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin-top:1.2rem;font-size:.9rem;color:var(--muted)">提示：页面中的点赞与收藏状态仅保存在当前浏览器，刷新后重置。内容更新时间为 2026 年 12 月 3 日。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">汉化指南</span>
+        <h2>食人之森中文版下载后的安装与语言切换</h2>
+        <p class="sub">按步骤操作可以避开绝大多数报错。建议在安装前关闭占用磁盘的同步软件，并预留两倍解压空间。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>准备与校验</h3>
+          <p>下载完成后先核对文件大小与校验值，确认压缩包完整。将安装目录放在纯英文或数字路径下，例如 D:\Games\ForestCN，避免中文与空格引发的读取异常。</p>
+        </div>
+        <div class="step">
+          <h3>安装运行库</h3>
+          <p>《食人之森》依赖常见图形与音频运行库。安装程序通常会自动部署，如提示失败，可先手动安装对应版本的运行库组件再重启安装。</p>
+        </div>
+        <div class="step">
+          <h3>切换中文语言</h3>
+          <p>进入游戏设置中的 Language 选项选择“简体中文”，重启后确认字幕与物品说明已生效。若界面仍是英文，检查补丁是否覆盖到了正确的子目录。</p>
+        </div>
+      </div>
+
+      <div class="strip" style="margin-top:1.4rem">
+        <h3>汉化文本覆盖范围</h3>
+        <p>当前中文版覆盖主菜单、任务提示、对话字幕、物品与成就名称、结局文本六大模块。森林中的环境录音保留原始音轨，仅提供中文字幕，这样既保留氛围，也方便理解关键线索。</p>
+        <span class="pill">菜单</span><span class="pill">字幕</span><span class="pill">物品</span><span class="pill">成就</span><span class="pill">结局</span>
+        <span class="pill warn">环境音保留原声</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="spec" style="background:#eaf5f2">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">配置要求</span>
+        <h2>运行食人之森中文版需要什么设备</h2>
+        <p class="sub">下表为常见设备下的参考标准。若追求更稳定的帧率，建议优先提升显卡与内存，而不是单纯调高分辨率。</p>
+      </div>
+
+      <table>
+        <tbody>
+          <tr><th>操作系统</th><td>Windows 10 / 11 64 位</td></tr>
+          <tr><th>处理器</th><td>四核 3.0GHz 及以上</td></tr>
+          <tr><th>内存</th><td>最低 8GB，推荐 16GB</td></tr>
+          <tr><th>显卡</th><td>显存 4GB 起的独立显卡</td></tr>
+          <tr><th>存储空间</th><td>建议预留 20GB 以上可用空间</td></tr>
+          <tr><th>显示模式</th><td>支持 1080P 与 1440P，中文界面可缩放</td></tr>
+        </tbody>
+      </table>
+
+      <div class="grid g-3" style="margin-top:1.2rem">
+        <div class="card"><h3>画质建议</h3><p>夜色场景雾效较重，中画质以上能明显改善视野。若出现掉帧，优先关闭动态模糊与高精度阴影。</p></div>
+        <div class="card"><h3>帧率稳定</h3><p>锁定帧率上限可减少场景切换时的顿挫。笔记本用户建议接通电源并选择高性能模式。</p></div>
+        <div class="card"><h3>硬盘读取</h3><p>游戏存在大量小文件，固态硬盘的加载体验明显优于机械硬盘，进图等待时间更短。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯与点评</span>
+        <h2>关于食人之森中文版的玩家观察</h2>
+        <p class="sub">结合近期玩家反馈整理的几则观察，涵盖版本更新、汉化质量与玩法体验，供准备入手的玩家参考。</p>
+      </div>
+
+      <div class="quote">“中文版最大的价值在于能读懂环境里的日记碎片，很多伏笔都藏在文字里，翻译到位之后，整条叙事线才真正连起来。”——玩家社群评论摘录</div>
+
+      <div class="grid g-2">
+        <div class="card prose">
+          <h3>版本动态：字体与术语细修</h3>
+          <p>近期汉化版本对部分技能名称与道具描述做了统一，修正了早期版本中同一物品在背包与提示框中叫法不一致的问题。对已使用旧补丁的玩家，建议重新覆盖一次文本文件，让术语保持一致。</p>
+          <p>与此同时，界面排版在 1440P 分辨率下的字距问题得到改善，长句提示不再出现换行错位，阅读效率更高。</p>
+        </div>
+        <div class="card prose">
+          <h3>玩法点评：恐惧来自选择</h3>
+          <p>与传统惊吓向作品不同，食人之森给玩家保留了足够多“走还是留”的决策空间。补给有限时，放弃一条支线去换取稳定存活，本身就是叙事的一部分。中文版把这些抉择的背景说明清楚之后，代入感提升明显。</p>
+          <p>对习惯快节奏动作游戏的玩家而言，前两小时可能略显缓慢；但一旦理解夜间的行为逻辑，节奏张力会逐渐显现。</p>
+        </div>
+        <div class="card prose">
+          <h3>社区反馈：新手最常卡住的三处</h3>
+          <ul>
+            <li>第一夜的营地篝火位置，容易误判方位。</li>
+            <li>药剂配方中的材料名在旧版本里表述模糊。</li>
+            <li>多个结局的触发条件需要结合日记提示才能看清。</li>
+          </ul>
+          <p>这三个问题在中文版说明中都有对应的文字提示，提前留意可以少走弯路。</p>
+        </div>
+        <div class="card prose">
+          <h3>下载与资源观察</h3>
+          <p>搜索“食人之森游戏下载中文版”的玩家，最常见的误操作是混用不同版本的补丁。建议先确认客户端版本号，再选择匹配的汉化包；整合直装版则更适合希望一步到位的用户。无论哪种方式，安装后都建议运行一次自检，确认字体与语言状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eaf5f2">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>食人之森中文版下载常见疑问</h2>
+        <p class="sub">点击问题展开答案，涵盖语言切换、黑屏、存档与配置等高频话题。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">中文版和原版存档是否互通？<span class="sign">+</span></button>
+          <div class="faq-a"><p>在版本号一致的前提下，存档文件结构相同，通常可以互通。跨版本混用时建议先备份，避免读取失败造成进度损失。若提示存档不兼容，请回退到生成该存档时的版本再导入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">安装后界面仍是英文怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>先进入设置把语言切换为简体中文并重启游戏。若仍无效，多半是汉化补丁没有覆盖到正确的资源目录，确认安装路径后重新覆盖一次文本与字体文件即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">启动黑屏或长时间无响应如何处理？<span class="sign">+</span></button>
+          <div class="faq-a"><p>先确认显卡驱动与运行库为较新版本，再把安装目录移动到纯英文路径。若问题依旧，可在启动参数中尝试窗口模式，排除分辨率与全屏切换冲突。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">低配电脑还能流畅游玩吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以在中低画质下运行，建议关闭动态模糊与高级阴影，并把帧率上限锁定在 30 帧以保持稳定。内存低于 8GB 时，夜间场景加载可能会变慢，建议关闭后台程序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">汉化后字幕有漏译或错位吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>主体文本已完成翻译，个别环境录音保留原声并附中文字幕。若发现长句错位，通常是字体版本与分辨率不匹配，更新字体包后即可改善。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩家留言</span>
+        <h2>下载体验与运行反馈</h2>
+        <p class="sub">来自玩家的真实使用感受摘录，展开可查看更多。</p>
+      </div>
+
+      <div class="comment">
+        <span class="who">林间行者</span> <span class="when">2026-11-28</span>
+        <p>按指南把目录改到英文路径后，第一次启动就顺利进去了，中文界面读起来很舒服，物品说明终于不用猜。</p>
+      </div>
+      <div class="comment hidden-comment">
+        <span class="who">雾中来客</span> <span class="when">2026-11-20</span>
+        <p>笔记本中画质稳定，夜间场景氛围很好。提醒后来的玩家，记得先装运行库再覆盖汉化补丁，顺序反了容易出错。</p>
+      </div>
+      <div class="comment hidden-comment">
+        <span class="who">守夜人阿澈</span> <span class="when">2026-11-12</span>
+        <p>日记碎片翻译得不错，几处伏笔读起来很顺。多结局建议一周目先随意体验，二周目再对照提示收集。</p>
+      </div>
+      <div class="comment hidden-comment">
+        <span class="who">南坡小院</span> <span class="when">2026-11-03</span>
+        <p>整合直装版省事，安装时记得勾语言选项。存档互通这类说明写得清楚，对新入手的人很友好。</p>
+      </div>
+      <button class="btn btn-ghost more-btn" id="moreComments" style="color:var(--brand);border-color:var(--brand-3);background:#fff">展开更多留言</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>食人之森游戏下载中文版</h4>
+        <p style="font-size:.88rem;margin:0">专注整理《食人之森》中文版相关信息，包含下载方式、汉化说明、配置要求与玩家问答，帮助中文玩家顺利进入森林。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">游戏简介</a></li>
+          <li><a href="#download">下载方式</a></li>
+          <li><a href="#guide">汉化指南</a></li>
+          <li><a href="#spec">配置要求</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关内容</h4>
+        <ul>
+          <li><a href="#news">资讯点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">玩家留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与与反馈</h4>
+        <ul>
+          <li><a href="#" id="submitEntry">投稿入口</a></li>
+          <li><a href="#" id="reportEntry">问题举报</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 食人之森游戏下载中文版 · 内容更新于 2026 年 12 月 3 日</span>
+      <span>本页信息仅供参考，下载前请核对版本与文件校验值。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=900){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单';
+      }
+    });
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // tag filter
+  var tagBar=document.getElementById('tagBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#dlList .card'));
+  var filterStatus=document.getElementById('filterStatus');
+  var currentTag='all';
+  function applyFilter(){
+    var keyword=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tag')||'').split(' ');
+      var tagOk=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var textOk=!keyword||card.textContent.toLowerCase().indexOf(keyword)>-1;
+      if(tagOk&&textOk){card.classList.remove('hidden');shown++;}
+      else{card.classList.add('hidden');}
+    });
+    filterStatus.textContent='共 '+shown+' 条结果';
+  }
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag-btn');
+    if(!btn)return;
+    tagBar.querySelectorAll('.tag-btn').forEach(function(b){b.classList.remove('active')});
+    btn.classList.add('active');
+    currentTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // search
+  var searchInput=document.getElementById('searchInput');
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var shown=filterStatus.textContent;
+    showToast('搜索完成：'+shown.replace('共 ','').replace(' 条结果','')+' 条匹配');
+    document.getElementById('download').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // like / save / share
+  document.querySelectorAll('#dlList .act').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('like')){
+        var numEl=btn.querySelector('.num');
+        var base=parseInt(btn.getAttribute('data-base'),10);
+        if(btn.classList.contains('liked')){
+          btn.classList.remove('liked');
+          numEl.textContent=base;
+          showToast('已取消点赞');
+        }else{
+          btn.classList.add('liked');
+          numEl.textContent=base+1;
+          showToast('点赞成功，感谢支持');
+        }
+      }else if(btn.classList.contains('save')){
+        var saved=btn.classList.toggle('saved');
+        btn.textContent=saved?'已收藏':'收藏';
+        showToast(saved?'已加入收藏':'已取消收藏');
+      }else if(btn.classList.contains('share')){
+        var title=btn.closest('.card').querySelector('h3').textContent;
+        if(navigator.share){
+          navigator.share({title:title,text:'食人之森游戏下载中文版相关资源',url:location.href}).catch(function(){});
+        }else{
+          showToast('分享链接：'+location.href);
+        }
+      }
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(i){i.classList.remove('open')});
+      if(!isOpen)item.classList.add('open');
+    });
+  });
+
+  // comments toggle
+  var moreBtn=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=document.querySelectorAll('.hidden-comment');
+    var anyHidden=Array.prototype.some.call(hidden,function(c){return c.classList.contains('hidden-comment')===false?false:true});
+    hidden.forEach(function(c){c.classList.remove('hidden-comment')});
+    moreBtn.style.display='none';
+    showToast('已展开全部留言');
+  });
+
+  // modal
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open')});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('open')});
+
+  document.getElementById('submitEntry').addEventListener('click',function(e){
+    e.preventDefault();
+    modalTitle.textContent='投稿入口';
+    modalBody.innerHTML='<p style="font-size:.9rem;color:#5d716d">欢迎提交与食人之森中文版相关的配置经验、汉化反馈或玩法提示。</p>'+
+      '<input type="text" id="entryTitle" placeholder="投稿标题">'+
+      '<textarea id="entryBody" placeholder="请描述你的内容"></textarea>'+
+      '<button class="btn btn-primary" id="entrySend" style="background:#0f5c4f;color:#fff">提交</button>';
+    modal.classList.add('open');
+    document.getElementById('entrySend').addEventListener('click',function(){
+      var t=document.getElementById('entryTitle').value.trim();
+      if(!t){showToast('请先填写投稿标题');return;}
+      modal.classList.remove('open');
+      showToast('投稿已提交，感谢你的分享');
+    });
+  });
+
+  document.getElementById('reportEntry').addEventListener('click',function(e){
+    e.preventDefault();
+    modalTitle.textContent='问题举报';
+    modalBody.innerHTML='<p style="font-size:.9rem;color:#5d716d">如发现资源失效、文本错误或版本不符，请填写以下信息。</p>'+
+      '<textarea id="reportBody" placeholder="请描述问题，例如失效的下载项或错误提示"></textarea>'+
+      '<button class="btn btn-primary" id="reportSend" style="background:#0f5c4f;color:#fff">提交反馈</button>';
+    modal.classList.add('open');
+    document.getElementById('reportSend').addEventListener('click',function(){
+      var v=document.getElementById('reportBody').value.trim();
+      if(!v){showToast('请先填写问题描述');return;}
+      modal.classList.remove('open');
+      showToast('反馈已记录，我们会尽快核查');
+    });
+  });
+
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
